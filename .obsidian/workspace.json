@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering/one-model-per-task.md",
-                "mode": "preview",
+                "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering/Foundation models.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "one-model-per-task"
+              "title": "Foundation models"
             }
           }
         ]
@@ -94,7 +94,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 256.81458282470703
+    "width": 200
   },
   "right": {
     "id": "17ed0a2c66c47875",
@@ -182,8 +182,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -200,9 +199,10 @@
   "active": "ab39a1e6afd5f377",
   "lastOpenFiles": [
     "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering/What Is AI Engineering?.md",
+    "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering/Foundation models.md",
+    "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering/one-model-per-task.md",
     "2 Areas/AI Engineer/Introduction/How LLMs Work/How LLMs Work.md",
     "2 Areas/AI Engineer/Introduction/Introduction.md",
-    "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering/one-model-per-task.md",
     "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering",
     "2 Areas/AI Engineer/Introduction/How LLMs Work",
     "2 Areas/AI Engineer/AI Engineer.md",
@@ -235,7 +235,6 @@
     "3 Resources/Learn how to build any full-stack application with AI/2025 Saas Tech Stack/Common AI Errors.md",
     "3 Resources/Learn how to build any full-stack application with AI/2025 Saas Tech Stack/API Conclusion.md",
     "3 Resources/Learn how to build any full-stack application with AI/2025 Saas Tech Stack/API Workflow.md",
-    "3 Resources/Learn how to build any full-stack application with AI/2025 Saas Tech Stack/API Endpoints.md",
     "3 Resources/Learn how to build any full-stack application with AI/2025 Saas Tech Stack",
     "Untitled 2.canvas",
     "4 Archive/images/Pasted image 20260408151156.png",
