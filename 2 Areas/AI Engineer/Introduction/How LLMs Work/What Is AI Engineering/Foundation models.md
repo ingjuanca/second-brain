@@ -21,6 +21,6 @@ Ninguno. Solo escribes instrucciones. Por ejemplo, tu solicitud podría incluir 
 
 Así, una función que antes requería muchos datos y entrenamiento ahora funciona en una tarde, porque alguien más ya hizo el entrenamiento.
 
-Para resumir: los modelos de base, o LLMs, se entrenan una vez, con enormes cantidades de texto. Un solo modelo puede hacer muchos trabajos a partir de instrucciones sencillas. Y tu código se comunica con él mediante una API: entra texto y sale texto.
+Para resumir: **los modelos de base, o LLMs, se entrenan una vez, con enormes cantidades de texto.** **Un solo modelo puede hacer muchos trabajos a partir de instrucciones sencillas. Y tu código se comunica con él mediante una API: entra texto y sale texto.**
 
 A continuación veremos por qué esta primera versión es solo el comienzo del trabajo, y cuál es tu papel como ingeniero de IA.
