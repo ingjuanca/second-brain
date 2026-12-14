@@ -13,8 +13,8 @@ En los equipos reales, la línea entre ambos roles es difusa. Por ejemplo, en un
 
 Hagamos una prueba rápida. Alguien reúne diez mil imágenes de radiografías etiquetadas y entrena un modelo para detectar huesos rotos. Pausa un momento y piensa: ¿qué rol es ese?
 
-Es ingeniería de machine learning. Una regla práctica: si el trabajo empieza con un conjunto de datos y termina con un modelo entrenado, es ingeniería de machine learning. Si empieza con un modelo y termina con una funcionalidad que la gente usa, es ingeniería de IA.
+Es ingeniería de machine learning. Una regla práctica: **si el trabajo empieza con un conjunto de datos y termina con un modelo entrenado, es ingeniería de machine learning. Si empieza con un modelo y termina con una funcionalidad que la gente usa, es ingeniería de IA.**
 
-En resumen: los ingenieros de machine learning construyen y entrenan modelos. Los ingenieros de IA construyen productos sobre modelos que ya existen. Y la mayoría de las habilidades que necesitas como ingeniero de IA son habilidades de software, aplicadas a un nuevo tipo de componente.
+En resumen: los ingenieros de machine learning construyen y entrenan modelos. **Los ingenieros de IA construyen productos sobre modelos que ya existen.** **Y la mayoría de las habilidades que necesitas como ingeniero de IA son habilidades de software, aplicadas a un nuevo tipo de componente.**
 
 A continuación veremos qué tareas hacen bien los modelos de IA.
