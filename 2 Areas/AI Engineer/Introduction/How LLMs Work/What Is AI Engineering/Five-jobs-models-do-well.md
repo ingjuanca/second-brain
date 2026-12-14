@@ -1,7 +1,7 @@
 
 ---
 
-En la lección anterior vimos que los ingenieros de IA construyen productos usando modelos de IA. Pero para crear productos útiles, hay que entender en qué son buenos estos modelos y dónde tienen dificultades.
+En la lección anterior vimos que los ingenieros de IA construyen productos usando modelos de IA. **Pero para crear productos útiles, hay que entender en qué son buenos estos modelos y dónde tienen dificultades**.
 
 Tomemos la aplicación de soporte en la que hemos estado trabajando. Tu equipo quiere añadir IA, y la hoja de ruta tiene cuatro ideas: un chatbot con IA, búsqueda con IA para el centro de ayuda, IA para calcular totales de facturas y IA para validar direcciones de correo electrónico. Antes de elegir una, veamos qué hacen realmente bien los modelos.
 
@@ -9,7 +9,7 @@ Cuando construyes funciones de IA, la mayor parte del trabajo tiene que ver con 
 
 Escribir reglas para entender eso es casi imposible. Entenderlo es trabajo del modelo. El modelo lee el texto desordenado y te devuelve algo con lo que tu código puede trabajar. En este caso, por ejemplo: un tipo, una función y una fecha límite.
 
-La mayoría de las funciones de IA construidas sobre esto caen en cinco tipos: chat, búsqueda, extracción, clasificación y agentes. Veámoslos uno por uno.
+La mayoría de las funciones de IA construidas sobre esto caen en cinco tipos: **chat, búsqueda, extracción, clasificación y agentes. Veámoslos uno por uno.**
 
 El primer tipo es el chat. Un usuario hace una pregunta con sus propias palabras, y el modelo responde en lenguaje sencillo. Por ejemplo, un asistente de soporte, la ayuda para redactar textos o la explicación de un mensaje de error. Una caja de chat es relativamente fácil de añadir, pero a menudo difícil de hacer confiable, porque los usuarios pueden preguntar cualquier cosa. Cuanto más acotada es la tarea, más fácil es que el modelo sea confiable.
 
