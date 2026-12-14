@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "a85b2b504d81161c",
+        "id": "a9d24e36665c6963",
         "type": "tabs",
         "children": [
           {
-            "id": "0c74274f3bc73f76",
+            "id": "ab39a1e6afd5f377",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2 Areas/Software Architecture/Understand the basics/What is Software Architecture.md",
-                "mode": "source",
+                "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering/one-model-per-task.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "What is Software Architecture"
+              "title": "one-model-per-task"
             }
           }
         ]
@@ -94,7 +94,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 340.5
+    "width": 256.81458282470703
   },
   "right": {
     "id": "17ed0a2c66c47875",
@@ -197,10 +197,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0c74274f3bc73f76",
+  "active": "ab39a1e6afd5f377",
   "lastOpenFiles": [
-    "2 Areas/Software Architecture/Software Architecture.md",
+    "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering/What Is AI Engineering?.md",
+    "2 Areas/AI Engineer/Introduction/How LLMs Work/How LLMs Work.md",
+    "2 Areas/AI Engineer/Introduction/Introduction.md",
+    "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering/one-model-per-task.md",
+    "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering",
+    "2 Areas/AI Engineer/Introduction/How LLMs Work",
+    "2 Areas/AI Engineer/AI Engineer.md",
+    "2 Areas/AI Engineer/Introduction",
     "2 Areas/Software Architecture/Understand the basics/What is Software Architecture.md",
+    "2 Areas/AI Engineer",
+    "2 Areas/Software Architecture/Software Architecture.md",
     "2 Areas/Software Architecture/Understand the basics",
     "2 Areas/Software Architecture",
     "2 Areas/F.md",
@@ -227,17 +236,8 @@
     "3 Resources/Learn how to build any full-stack application with AI/2025 Saas Tech Stack/API Conclusion.md",
     "3 Resources/Learn how to build any full-stack application with AI/2025 Saas Tech Stack/API Workflow.md",
     "3 Resources/Learn how to build any full-stack application with AI/2025 Saas Tech Stack/API Endpoints.md",
-    "3 Resources/Learn how to build any full-stack application with AI/2025 Saas Tech Stack/Async - Await.md",
-    "3 Resources/Learn how to build any full-stack application with AI/2025 Saas Tech Stack/APIs Overview.md",
-    "3 Resources/Learn how to build any full-stack application with AI/2025 Saas Tech Stack/NextJS Default Files.md",
-    "3 Resources/Learn how to build any full-stack application with AI/2025 Saas Tech Stack/NextJS Structure Example.md",
-    "3 Resources/Learn how to build any full-stack application with AI/2025 Saas Tech Stack/NextJS Routing.md",
     "3 Resources/Learn how to build any full-stack application with AI/2025 Saas Tech Stack",
     "Untitled 2.canvas",
-    "0 Inbox/Untitled 6.base",
-    "3 Resources/Learn how to build any full-stack application with AI/Web dev fundamentals",
-    "3 Resources/Learn how to build any full-stack application with AI/Introduction",
-    "3 Resources/Learn how to build any full-stack application with AI",
     "4 Archive/images/Pasted image 20260408151156.png",
     "4 Archive/images/Pasted image 20260407080734.png",
     "Untitled 1.canvas",
