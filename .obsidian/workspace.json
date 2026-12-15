@@ -13,12 +13,24 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering/Five-jobs-models-do-well.md",
+                "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering/one-model-per-task.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Five-jobs-models-do-well"
+              "title": "one-model-per-task"
+            }
+          },
+          {
+            "id": "480bbe9c3420bad8",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
             }
           },
           {
@@ -35,7 +47,8 @@
               "title": "From-demo-to-product"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -197,7 +210,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -211,7 +225,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ab39a1e6afd5f377",
+  "active": "480bbe9c3420bad8",
   "lastOpenFiles": [
     "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering/What Is AI Engineering?.md",
     "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering/Five-jobs-models-do-well.md",
