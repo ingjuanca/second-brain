@@ -1,0 +1,14 @@
+
+---
+
+**1. La ventana de contexto** Cada modelo tiene un máximo de tokens que puede procesar en una sola solicitud. Ese máximo se reparte entre lo que envías (instrucciones, historial, documentos) y lo que el modelo responde. Si el texto no cabe, la solicitud no puede completarse como esperas. Lo importante es que el límite se mide en tokens, no en palabras ni en páginas. Un mismo texto puede ocupar más tokens en un idioma que en otro, así que un documento que cabe en inglés puede no caber en español. Por eso, antes de trabajar con textos largos, conviene saber cuántos tokens tienen.
+
+**2. El límite de salida** Además de la ventana de contexto, al llamar a una API puedes fijar un máximo de tokens para la respuesta. Cuando el modelo alcanza ese número, se detiene, aunque la frase no haya terminado. Esto es un punto que suele confundir: la solicitud no devuelve error, simplemente llega una respuesta incompleta. Si notas que las respuestas terminan de forma abrupta, revisa este valor. Puedes subirlo o pedir al modelo una respuesta más breve.
+
+**3. Contar tokens antes de enviar** No hace falta llamar al modelo para saber cuántos tokens tiene un texto. Una biblioteca tokenizadora se ejecuta en tu propio código y divide el texto de la misma forma que lo hace el modelo. Por ejemplo, tiktoken es la herramienta habitual para los modelos de OpenAI. Lo importante es usar el tokenizador que corresponde a tu modelo exacto, porque los modelos más nuevos pueden usar tokenizadores distintos y el conteo cambia. Como ejemplo de la lección, un saludo en español ocupa once tokens con el tokenizador de GPT-4 y siete con el de GPT-5.
+
+**4. Estimar el costo** Con el conteo en mano puedes calcular el precio. La fórmula es dividir los tokens entre un millón y multiplicar por el precio por millón. Por ejemplo, un prompt de 2,000 tokens a 2 dólares por millón cuesta menos de medio centavo. Por sí solo parece insignificante, pero si esa misma solicitud se envía un millón de veces al mes, el gasto sube a unos 4,000 dólares. Por eso el conteo de tokens es también una herramienta de presupuesto.
+
+**5. Otros proveedores** Cada proveedor tiene su propio tokenizador, así que las cifras de OpenAI no sirven para otros modelos. Para un conteo exacto, usa la herramienta oficial de cada proveedor. Para una estimación rápida en inglés, la regla práctica es que tres cuartos de palabra equivalen aproximadamente a un token.
+
+**En resumen** La ventana de contexto limita todo lo que entra y sale de una solicitud. El límite de salida controla la respuesta y puede cortarla a mitad de una frase. Contar tokens antes de enviar te dice si el texto cabe y cuánto costará. Con estas tres ideas puedes anticipar problemas de longitud, de respuestas incompletas y de gasto.
