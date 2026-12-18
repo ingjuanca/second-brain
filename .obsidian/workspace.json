@@ -42,7 +42,7 @@
               "type": "markdown",
               "state": {
                 "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/Tokens-and-cost.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -123,7 +123,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "17ed0a2c66c47875",
