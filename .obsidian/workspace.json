@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/What-tokens-are.md",
+                "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/How-a-tokenizer-decides-where-to-cut.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "What-tokens-are"
+              "title": "How-a-tokenizer-decides-where-to-cut"
             }
           }
         ],
