@@ -7,7 +7,7 @@ En la lección anterior, usamos una aplicación de atención al cliente que env�
 
 Podrías pensar que el modelo lee tu texto como lo haces tú, letra por letra y palabra por palabra. No es así. **Antes de que tu texto llegue al modelo, un programa aparte lo divide en piezas. Ese programa se llama tokenizador, y cada pieza se llama token.**
 
-Un token es un fragmento de texto que aparece con frecuencia en la escritura. Por ejemplo, tomemos el correo del cliente "¡I was overcharged!". El tokenizador de GPT-5 lo divide en cinco tokens. El primero, "I", es una palabra completa. El siguiente es "was", con el espacio delante. Muy a menudo, un token es una palabra con su espacio. "Overcharged" se divide en dos partes, "over" y "charged". Y el signo de exclamación es un token de puntuación.
+Un token es un fragmento de texto que aparece con frecuencia en la escritura. Por ejemplo, tomemos el correo del cliente "¡I was overcharged!". El tokenizador de GPT-5 lo divide en cinco tokens. El primero, "I", es una palabra completa. El siguiente es " was", con el espacio delante. Muy a menudo, un token es una palabra con su espacio. "Overcharged" se divide en dos partes, "over" y "charged". Y el signo de exclamación "!" es un token de puntuación.
 
 El tokenizador tiene una lista fija de todos los tokens que conoce. Esa lista se llama vocabulario. El vocabulario de GPT-5 tiene unos doscientos mil tokens. La posición de cada token en esa lista es su número, llamado ID. Así, el correo llega al modelo como cinco IDs. Esos números son todo lo que el modelo recibe. Nunca ve tus letras.
 
