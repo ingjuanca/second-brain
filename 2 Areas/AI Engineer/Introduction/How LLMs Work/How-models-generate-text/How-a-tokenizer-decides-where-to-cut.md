@@ -13,7 +13,7 @@ La lección propone un reto: "serendipitous" es una palabra real pero poco frecu
 
 Los nombres también se parten. El apellido "Nakamura" se convierte en dos tokens: "Nakam" y "ura". Cortes como "ser", "end" o "ipit" no tienen significado por sí solos; el tokenizador solo conoce qué fragmentos fueron comunes en el texto que analizó.
 
-Los espacios importan. En la frase "the app crashed and the export broke", el primer "the" y el segundo "the", que va precedido de un espacio, son tokens distintos con IDs distintos. Por eso la misma palabra puede cortarse de forma diferente según dónde aparezca. Por ejemplo, "strawberry" suelta son tres tokens, pero dentro de una oración, con un espacio delante, es lo bastante común como para ser uno solo.
+Los espacios importan. En la frase "the app crashed and the export broke", el primer "the" y el segundo " the", que va precedido de un espacio, son tokens distintos con IDs distintos. Por eso la misma palabra puede cortarse de forma diferente según dónde aparezca. Por ejemplo, "strawberry" suelta son tres tokens, pero dentro de una oración, con un espacio delante, es lo bastante común como para ser uno solo.
 
 Los números también se cortan en fragmentos de hasta tres dígitos. En "invoice number 4471", el número se divide en dos tokens: "447" y "1". Esto ayuda a explicar por qué las operaciones aritméticas son poco confiables para un modelo, y por qué los totales de facturas deberían calcularse con código.
 
