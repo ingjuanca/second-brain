@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/Token-limits-and-counting-tokens.md",
+                "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/What-tokens-are.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Token-limits-and-counting-tokens"
+              "title": "What-tokens-are"
             }
           }
         ],
