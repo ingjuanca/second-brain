@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/The-generation-loop-and-streaming.md",
+                "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/One-prediction-step.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The-generation-loop-and-streaming"
+              "title": "One-prediction-step"
             }
           }
         ],
@@ -229,8 +229,8 @@
   "active": "1c8698a2d24adb5f",
   "lastOpenFiles": [
     "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/How-models-generate-text.md",
-    "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/One-prediction-step.md",
     "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/The-generation-loop-and-streaming.md",
+    "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/One-prediction-step.md",
     "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/Token-limits-and-counting-tokens.md",
     "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/Tokens-and-cost.md",
     "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/How-a-tokenizer-decides-where-to-cut.md",
