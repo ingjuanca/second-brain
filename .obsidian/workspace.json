@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/Token-limits-and-counting-tokens.md",
-                "mode": "source",
+                "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/One-prediction-step.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Token-limits-and-counting-tokens"
+              "title": "One-prediction-step"
             }
           }
         ],
@@ -229,10 +229,11 @@
   "active": "1c8698a2d24adb5f",
   "lastOpenFiles": [
     "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/How-models-generate-text.md",
+    "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/One-prediction-step.md",
+    "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/Token-limits-and-counting-tokens.md",
     "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/Tokens-and-cost.md",
     "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/How-a-tokenizer-decides-where-to-cut.md",
     "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/What-tokens-are.md",
-    "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/Token-limits-and-counting-tokens.md",
     "2 Areas/AI Engineer/Introduction/How LLMs Work/How LLMs Work.md",
     "2 Areas/AI Engineer/Introduction/Introduction.md",
     "2 Areas/AI Engineer/Introduction/How LLMs Work/What Is AI Engineering/What Is AI Engineering?.md",
@@ -265,7 +266,6 @@
     "3 Resources/Programación Reactiva/Introducción/Proceso.md",
     "0 Inbox/Untitled 8.base",
     "0 Inbox/Untitled 7.base",
-    "3 Resources/Learn how to build any full-stack application with AI/Introduction/Tech Stack.md",
     "Untitled 2.canvas",
     "4 Archive/images/Pasted image 20260408151156.png",
     "4 Archive/images/Pasted image 20260407080734.png",
