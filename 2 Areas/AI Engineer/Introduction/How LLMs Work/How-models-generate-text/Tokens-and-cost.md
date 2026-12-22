@@ -3,7 +3,7 @@
 
 **Introducción:** la lección anterior mostró que el texto común se convierte en pocos tokens y el texto poco frecuente en muchos. Como los tokens determinan el costo, esta lección explica cómo se cobra, cómo estimar la cantidad de tokens de un texto y por qué un mismo significado puede costar cantidades muy distintas.
 
-**Cómo se cobra:** cuando tu aplicación llama a un modelo mediante su API, la factura se calcula en tokens. Pagas por cada token que envías, llamados tokens de entrada, y por cada token que el modelo devuelve, llamados tokens de salida. Los precios se publican por millón de tokens.
+**Cómo se cobra:** cuando tu aplicación llama a un modelo mediante su API, la factura se calcula en tokens. **Pagas por cada token que envías, llamados tokens de entrada, y por cada token que el modelo devuelve, llamados tokens de salida. Los precios se publican por millón de tokens**.
 
 **Cómo estimar tokens en inglés:** un token equivale aproximadamente a tres cuartos de palabra. Mil tokens son unas 750 palabras, una página de unas 500 palabras son unos 700 tokens y un mensaje de chat de una línea son unos 10 a 20 tokens. Esta regla solo funciona para el inglés.
 

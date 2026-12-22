@@ -9,7 +9,7 @@ Podrías pensar que el modelo lee tu texto como lo haces tú, letra por letra y 
 
 Un token es un fragmento de texto que aparece con frecuencia en la escritura. Por ejemplo, tomemos el correo del cliente "¡I was overcharged!". El tokenizador de GPT-5 lo divide en cinco tokens. El primero, "I", es una palabra completa. El siguiente es " was", con el espacio delante. Muy a menudo, un token es una palabra con su espacio. "Overcharged" se divide en dos partes, "over" y "charged". Y el signo de exclamación "!" es un token de puntuación.
 
-**El tokenizador tiene una lista fija de todos los tokens que conoce. Esa lista se llama vocabulario.** El vocabulario de GPT-5 tiene unos doscientos mil tokens. La posición de cada token en esa lista es su número, llamado ID. Así, el correo llega al modelo como cinco IDs. Esos números son todo lo que el modelo recibe. Nunca ve tus letras.
+**El tokenizador tiene una lista fija de todos los tokens que conoce. Esa lista se llama vocabulario.** El vocabulario de GPT-5 tiene unos doscientos mil tokens. **La posición de cada token en esa lista es su número, llamado ID. Así, el correo llega al modelo como cinco IDs. Esos números son todo lo que el modelo recibe. Nunca ve tus letras.**
 
 Esto explica un error muy conocido. Durante mucho tiempo, los chatbots populares decían que la palabra "strawberry" tiene dos R. Tiene tres. Y al mismo tiempo, esos mismos modelos escriben código que funciona y aprueban exámenes difíciles.
 
