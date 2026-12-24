@@ -41,16 +41,31 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/One-prediction-step.md",
+                "file": "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/Why-a-model-can-t-take-back-a-word.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "One-prediction-step"
+              "title": "Why-a-model-can-t-take-back-a-word"
+            }
+          },
+          {
+            "id": "e4620b487b1602f0",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.16.2"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -123,8 +138,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "17ed0a2c66c47875",
@@ -226,9 +240,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1c8698a2d24adb5f",
+  "active": "e4620b487b1602f0",
   "lastOpenFiles": [
     "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/How-models-generate-text.md",
+    "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/Why-a-model-can-t-take-back-a-word.md",
     "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/The-generation-loop-and-streaming.md",
     "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/One-prediction-step.md",
     "2 Areas/AI Engineer/Introduction/How LLMs Work/How-models-generate-text/Token-limits-and-counting-tokens.md",
@@ -263,7 +278,6 @@
     "3 Resources/Programación Reactiva/Introducción/Por qué surge la Programación Reactiva.md",
     "3 Resources/Programación Reactiva/Programación Reactiva.md",
     "3 Resources/Programación Reactiva/Introducción/Patrones de Comunicación.md",
-    "3 Resources/Programación Reactiva/Introducción/Tipos de Comunicación.md",
     "0 Inbox/Untitled 8.base",
     "0 Inbox/Untitled 7.base",
     "Untitled 2.canvas",
